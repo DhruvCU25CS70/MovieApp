@@ -22,11 +22,13 @@ const App=()=>{
         throw new Error(data.Error || "Movie not found");
       }
       setResults(data);
-    }catch(err){
+    }
+    catch(err){
       console.error("Error fetching movies:", err);
       setResults(null);
       setError(err.message || "Movie not found");
-    }finally{
+    }
+    finally{
       setLoading(false);
     }
   }
